@@ -1,0 +1,44 @@
+{
+  "name": "booksy-automation",
+  "version": "1.0.0",
+  "description": "A headless Playwright automation service for booking appointments on Booksy via a RESTful API.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint .",
+    "test": "echo \"No tests yet!\" && exit 0"
+  },
+  "keywords": [
+    "booksy",
+    "playwright",
+    "automation",
+    "express",
+    "appointments",
+    "headless-browser",
+    "api"
+  ],
+  "author": "Naveed Malik <designer6453@gmail.com>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+   "dependencies": {
+    "axios": "^1.6.8",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.11.3",
+    "playwright": "^1.45.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.3",
+    "eslint": "^8.56.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/malikdesigner/booksy_automation.git"
+  }
+ 
+}
